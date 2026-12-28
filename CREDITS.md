@@ -6,3 +6,4 @@
 ## 한국어 음성
 
 - `E~Z_ko_f_n` : **Supertonic 3** (Supertone Inc.), 모델 라이선스 BigScience Open RAIL-M. 컴퓨터가 만든 합성 음성. 자르고 크기를 맞춤.
+- `4_vi_f_*` : **V-TTS** NF (CC BY-NC 4.0, 비상업용).
